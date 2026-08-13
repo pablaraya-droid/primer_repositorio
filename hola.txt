@@ -1,0 +1,6 @@
+
+
+- git init ----> Inicializa el repositorio
+- git status ----> Para ver el estado del repositorio y sus archivos
+- git add . ----> Para agregar los archivos al repositorio
+- git commit -m "____" -----> Para hacer el commit (Siempre debe ser descriptivo)
